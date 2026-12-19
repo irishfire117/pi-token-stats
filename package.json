@@ -1,0 +1,11 @@
+{
+  "name": "pi-token-stats",
+  "version": "0.1.4-local",
+  "description": "Token stats for pi sessions, with the Cost column replaced by an Anthropic Opus 5.5 equivalent-cost estimate ($4/M in, $20/M out, $0.40/M cache read, $5/M cache write). Counts delegated agents and subagent usage from usage entries, and sums models outside the current model list (/model, /model-scope) into one 'older models' row; --full lists each separately.",
+  "license": "MIT",
+  "type": "module",
+  "files": ["extensions"],
+  "pi": {
+    "extensions": ["./extensions"]
+  }
+}
